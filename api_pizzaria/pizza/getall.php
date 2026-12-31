@@ -6,8 +6,8 @@ header("Content-Type: application/json; charset=UTF-8");
 use  apiPizza\Config\Database;
 use  apiPizza\Models\Pizza;
 // Incluir arquivos de banco de dados e modelo
-require_once  __DIR__ . '/../../Config/Database.php';
-require_once  __DIR__ . '/../../Models/pizza.php';
+require_once  __DIR__ . '/../Config/Database.php';
+require_once  __DIR__ . '/../Models/Pizza.php';
 
 $database = new Database();
 $db = $database->getConnection();

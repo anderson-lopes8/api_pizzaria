@@ -7,9 +7,9 @@ header('Content-Type: application/json');
 header('Access-Control-Allow-Methods: POST');
 
 
-include_once '../../Config/Database.php';
+include_once '../Config/Database.php';
 
-include_once '../../Models/Bebida.php';
+include_once '../Models/Bebida.php';
 
 
 use Apipizza\Config\Database;

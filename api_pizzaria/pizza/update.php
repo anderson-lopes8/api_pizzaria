@@ -5,8 +5,8 @@ header('Content-Type: application/json');
 header('Access-Control-Allow-Methods: PUT');
 header('Access-Control-Allow-Headers: Access-Control-Allow-Headers,Content-Type,Access-Control-Allow-Methods, Authorization, X-Requested-With');
  
-include_once '../../Config/Database.php';
-include_once '../../Models/Pizza.php';
+include_once '../Config/Database.php';
+include_once '../Models/Pizza.php';
  
 use Apipizza\Config\Database;
 use Apipizza\Models\Pizza;  

@@ -4,8 +4,8 @@ header("Content-Type: application/json; charset=UTF-8");
 
 
 
-include_once  __DIR__ . '/../../Config/Database.php';
-include_once  __DIR__ . '/../../Models/bebida.php';
+include_once  __DIR__ . '/../Config/Database.php';
+include_once  __DIR__ . '/../Models/Bebida.php';
 
 use  apiPizza\Config\Database;
 use  apiBebida\Models\Bebida;

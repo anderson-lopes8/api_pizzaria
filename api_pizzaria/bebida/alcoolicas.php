@@ -7,8 +7,8 @@ use  apiPizza\Config\Database;
 use  apiBebida\Models\Bebida;
 
 
-require_once  __DIR__ . '/../../Config/Database.php';
-require_once  __DIR__ . '/../../Models/Bebida.php';
+require_once  __DIR__ . '/../Config/Database.php';
+require_once  __DIR__ . '/../Models/Bebida.php';
 
 $database = new Database();
 $db = $database->getConnection();
